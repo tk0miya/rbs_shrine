@@ -16,3 +16,7 @@ path: .gem_rbs_collection
 gems:
   - name: pathname
   - name: strscan
+  # down 6.0.0 bundles RBS that refers to types of its development dependencies
+  # (http and httpx), which cannot be resolved here and break `rbs validate`.
+  - name: down
+    ignore: true
