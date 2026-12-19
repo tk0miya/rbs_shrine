@@ -206,7 +206,7 @@ GEM
       rubocop-rspec (~> 3.0)
     ruby-progressbar (1.13.0)
     securerandom (0.4.1)
-    shrine (3.12.0)
+    shrine (3.12.1)
       content_disposition (~> 1.0)
       down (>= 6.1.2, < 7)
     steep (2.1.0)
